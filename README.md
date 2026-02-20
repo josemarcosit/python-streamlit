@@ -2,7 +2,7 @@
 
 An interactive dashboard developed with **Streamlit** and **Python** for analyzing data from the Northwind database.
 
-## 📋 Description
+## Description
 
 This project provides a modern web application that connects to a **SQL Server** database (Northwind) and presents visual analyses and statistics about:
 
@@ -11,7 +11,7 @@ This project provides a modern web application that connects to a **SQL Server**
 - **Revenue**: Revenue analysis and sales details
 - **Trends**: Charts and data visualizations over time
 
-## 🛠️ Technologies Used
+## Technologies Used
 
 - **Streamlit** - Framework for creating interactive web applications
 - **Python 3.x** - Programming language
@@ -22,7 +22,7 @@ This project provides a modern web application that connects to a **SQL Server**
 - **NumPy** - Numerical computing
 - **Matplotlib** - Complementary visualizations
 
-## 📦 Installation
+## Installation
 
 ### Prerequisites
 
@@ -72,7 +72,7 @@ This project provides a modern web application that connects to a **SQL Server**
    connection_string = "DRIVER={ODBC Driver 17 for SQL Server};SERVER=your-server;DATABASE=Northwind;UID=your-user;PWD=your-password"
    ```
 
-## 🚀 Running the Application
+## Running the Application
 
 ```bash
 streamlit run app.py
@@ -80,7 +80,7 @@ streamlit run app.py
 
 The application will automatically open in your browser at `http://localhost:8501`
 
-## 📁 Project Structure
+## Project Structure
 
 ```
 python-streamlit/
@@ -94,7 +94,7 @@ python-streamlit/
     └── top-selling-dash.png      # Top categories screenshot
 ```
 
-## 📊 Features
+## Features
 
 ### Main Dashboard (`app.py`)
 
@@ -134,7 +134,7 @@ Contains additional analyses and data exploration with Jupyter Notebook, includi
 - Statistical analyses
 - Exploratory visualizations
 
-## 🔧 Database Configuration
+## Database Configuration
 
 This project uses the **Northwind** database from SQL Server. Make sure you have:
 
@@ -144,7 +144,7 @@ This project uses the **Northwind** database from SQL Server. Make sure you have
 
 > **Note:** The dashboard displays data from the Northwind sample database, including products, orders, customers, and suppliers from the years 1996-1998.
 
-## 📝 Environment Variables (Optional)
+## Environment Variables (Optional)
 
 For better security, you can use environment variables instead of hardcoding credentials:
 
@@ -157,7 +157,7 @@ load_dotenv()
 connection_string = os.getenv("DATABASE_URL")
 ```
 
-## 🐛 Troubleshooting
+## Troubleshooting
 
 ### Error: "ODBC Driver 17 for SQL Server not found"
 - Install the Microsoft ODBC Driver 17 for SQL Server
@@ -171,18 +171,18 @@ connection_string = os.getenv("DATABASE_URL")
 - Verify that all dependencies are installed
 - Try reinstalling: `pip install --upgrade streamlit`
 
-## 📚 Additional Resources
+## Additional Resources
 
 - [Streamlit Documentation](https://docs.streamlit.io/)
 - [SQLAlchemy Documentation](https://docs.sqlalchemy.org/)
 - [Plotly Documentation](https://plotly.com/python/)
 - [Northwind Database](https://github.com/Microsoft/sql-server-samples)
 
-## 📄 License
+## License
 
 This project is provided as is for educational and demonstration purposes.
 
-## 🤝 Contributing
+## Contributing
 
 Contributions are welcome! Feel free to:
 - Report bugs or issues
@@ -190,11 +190,8 @@ Contributions are welcome! Feel free to:
 - Improve documentation
 - Submit pull requests
 
-## ✉️ Contact
+## Contact
 
 For questions or suggestions, open an issue in the repository.
 
----
 
-**Developed with ❤️ using Streamlit and Python**
-*Last Updated: February 5, 2026*
